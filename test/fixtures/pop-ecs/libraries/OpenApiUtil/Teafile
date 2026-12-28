@@ -1,0 +1,12 @@
+{
+  "name": "OpenApiUtil",
+  "scope": "alibabacloud",
+  "version": "0.2.9",
+  "main": "./main.tea",
+  "releases": {
+    "java": "com.aliyun:openapiutil:0.2.2"
+  },
+  "java": {
+    "package": "com.aliyun.openapiutil"
+  }
+}

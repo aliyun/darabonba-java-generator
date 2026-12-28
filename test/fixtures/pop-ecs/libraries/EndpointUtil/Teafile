@@ -1,0 +1,12 @@
+{
+  "name": "EndpointUtil",
+  "scope": "alibabacloud",
+  "version": "0.2.1",
+  "main": "./main.tea",
+  "releases": {
+    "java": "com.aliyun:endpoint-util:0.0.8"
+  },
+  "java": {
+    "package": "com.aliyun.endpointutil"
+  }
+}
