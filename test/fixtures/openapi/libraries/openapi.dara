@@ -1,0 +1,10 @@
+type @endpoint = string
+
+model Config = {
+  endpoint?: string,
+  regionId?: string,
+  disableHttp2?: boolean,
+  returnErrorResponse?: boolean,
+}
+
+init(config: Config);

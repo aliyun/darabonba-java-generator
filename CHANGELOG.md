@@ -1,5 +1,9 @@
 # ChangeLog
 
+## 1.3.7 - 2026-12-28
+> Include the SDK package version and endpoint source in the User-Agent of generated OpenAPI clients while preserving compatibility with older OpenAPI Core versions.
+> Escape backslashes correctly in generated comments and string expressions.
+
 ## 1.3.6 - 2024-01-14
 
 > Fix field name for object.

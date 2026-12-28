@@ -1,0 +1,12 @@
+import OpenApi;
+
+extends OpenApi;
+
+init(config: OpenApi.Config) {
+  super(pass(config));
+}
+
+static function pass(config: OpenApi.Config): OpenApi.Config {
+  config.regionId = `${config.regionId}-called`;
+  return config;
+}

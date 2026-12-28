@@ -1,0 +1,12 @@
+{
+  "scope": "alibabacloud",
+  "name": "OpenApi",
+  "version": "0.3.22",
+  "main": "./openapi.dara",
+  "releases": {
+    "java": "com.aliyun:tea-openapi:0.3.22"
+  },
+  "java": {
+    "package": "com.aliyun.teaopenapi"
+  }
+}

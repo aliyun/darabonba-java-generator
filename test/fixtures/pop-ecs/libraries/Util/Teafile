@@ -1,0 +1,13 @@
+{
+  "name": "Util",
+  "scope": "darabonba",
+  "version": "0.2.14",
+  "main": "./main.tea",
+  "releases": {
+    "java": "com.aliyun:tea-util:0.2.23"
+  },
+  "java": {
+    "package": "com.aliyun.teautil",
+    "className": "Common"
+  }
+}

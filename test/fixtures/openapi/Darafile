@@ -1,0 +1,20 @@
+{
+  "scope": "alibabacloud",
+  "name": "Example",
+  "version": "1.2.3",
+  "main": "./main.dara",
+  "releases": {
+    "java": "com.aliyun:example:1.2.3"
+  },
+  "java": {
+    "package": "com.aliyun.test",
+    "packageInfo": {
+      "groupId": "com.aliyun",
+      "artifactId": "example",
+      "version": "1.2.3"
+    }
+  },
+  "libraries": {
+    "OpenApi": "alibabacloud:OpenApi:*"
+  }
+}
