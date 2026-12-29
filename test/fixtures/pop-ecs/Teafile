@@ -1,0 +1,29 @@
+{
+  "scope": "alibabacloud",
+  "name": "Ecs20140526",
+  "version": "1.0.84",
+  "main": "./main.tea",
+  "releases": {
+    "java": "com.aliyun:ecs20140526:8.11.7"
+  },
+  "libraries": {
+    "Util": "darabonba:Util:*",
+    "EndpointUtil": "alibabacloud:EndpointUtil:*",
+    "GatewayClient": "alibabacloud:GatewayPOP:*",
+    "OpenApiUtil": "alibabacloud:OpenApiUtil:*",
+    "OpenApi": "alibabacloud:OpenApi:*"
+  },
+  "java": {
+    "package": "com.aliyun.ecs20140526",
+    "enableMinimizeModelName": false,
+    "packageInfo": {
+      "description": "Alibaba Cloud Elastic Compute Service (20140526) SDK for Java",
+      "url": "https://github.com/aliyun/alibabacloud-java-sdk",
+      "licenseName": "The Apache License, Version 2.0",
+      "licenseUrl": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+      "developerId": "aliyunproducts",
+      "developerName": "Aliyun SDK",
+      "developerEmail": "aliyunsdk@aliyun.com"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+import OpenApi;
+
+extends OpenApi;
+
+init(config: OpenApi.Config, resolveLocal: boolean) {
+  super(config);
+  @endpoint = getEndpoint("ecs", config.regionId, config.endpoint, resolveLocal);
+  @endpoint = "override.example.com";
+}
+
+static function getEndpoint(product: string, regionId: string, endpoint: string, resolveLocal: boolean): string {
+  if (resolveLocal) {
+    return `${product}.${regionId}.example.com`;
+  }
+  return endpoint;
+}

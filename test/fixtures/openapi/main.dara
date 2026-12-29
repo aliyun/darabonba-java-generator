@@ -1,0 +1,16 @@
+import OpenApi;
+
+extends OpenApi;
+
+init(config: OpenApi.Config, __userAgentInitialEndpoint: boolean) {
+  super(config);
+  var __userAgentInitialEndpoint1 = "occupied";
+  @endpoint = getEndpoint("ecs", config.regionId, config.endpoint, __userAgentInitialEndpoint);
+}
+
+static function getEndpoint(product: string, regionId: string, endpoint: string, resolveLocal: boolean): string {
+  if (resolveLocal) {
+    return `${product}.${regionId}.example.com`;
+  }
+  return endpoint;
+}

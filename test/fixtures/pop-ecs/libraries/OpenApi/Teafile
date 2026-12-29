@@ -1,0 +1,16 @@
+{
+  "name": "OpenApi",
+  "scope": "alibabacloud",
+  "version": "0.3.21",
+  "main": "./main.tea",
+  "releases": {
+    "java": "com.aliyun:tea-openapi:0.3.10"
+  },
+  "libraries": {
+    "Util": "darabonba:Util:*"
+  },
+  "java": {
+    "package": "com.aliyun.teaopenapi",
+    "NoException": false
+  }
+}

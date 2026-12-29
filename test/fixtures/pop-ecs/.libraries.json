@@ -1,0 +1,7 @@
+{
+  "darabonba:Util:*": "libraries/Util",
+  "alibabacloud:EndpointUtil:*": "libraries/EndpointUtil",
+  "alibabacloud:GatewayPOP:*": "libraries/GatewayClient",
+  "alibabacloud:OpenApiUtil:*": "libraries/OpenApiUtil",
+  "alibabacloud:OpenApi:*": "libraries/OpenApi"
+}
